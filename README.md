@@ -113,7 +113,7 @@ The pretrained FRBWaveletNet checkpoint is archived on Zenodo.
 
 The checkpoint can be downloaded from:
 
-**Zenodo:** *DOI/link will be added after the software archive is published.*
+**Zenodo:** *https://doi.org/10.5281/zenodo.21906908*
 
 After downloading, place the checkpoint at:
 
